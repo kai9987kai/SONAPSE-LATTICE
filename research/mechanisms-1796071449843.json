@@ -1,0 +1,697 @@
+[
+  {
+    "seed": 1,
+    "variant": "linear",
+    "status": "completed",
+    "metrics": {
+      "testMse": 0.0000363860792788865,
+      "spikes": 794,
+      "updates": 256,
+      "carrierTicks": 5120,
+      "decoderWeights": [
+        0.4173877681208887,
+        0.8855540713589736
+      ]
+    },
+    "ms": 28.853700000000003
+  },
+  {
+    "seed": 1,
+    "variant": "pulse",
+    "status": "completed",
+    "metrics": {
+      "testMse": 0.08872387027289766,
+      "spikes": 794,
+      "updates": 256,
+      "carrierTicks": 5120,
+      "decoderWeights": [
+        0.8285549757203922,
+        0.6764002402405298
+      ]
+    },
+    "ms": 17.723700000000008
+  },
+  {
+    "seed": 1,
+    "variant": "hybrid",
+    "status": "completed",
+    "metrics": {
+      "testMse": 0.04798195035369161,
+      "spikes": 794,
+      "updates": 256,
+      "carrierTicks": 5120,
+      "decoderWeights": [
+        0.9232607913744945,
+        1.0837494135487504
+      ]
+    },
+    "ms": 12.5762
+  },
+  {
+    "seed": 1,
+    "variant": "reactive",
+    "status": "completed",
+    "metrics": {
+      "reward": -1,
+      "arrival": 2,
+      "ticks": 16
+    },
+    "ms": 1.2005000000000052
+  },
+  {
+    "seed": 1,
+    "variant": "planning",
+    "status": "completed",
+    "metrics": {
+      "reward": -1,
+      "arrival": 2,
+      "ticks": 16
+    },
+    "ms": 0.8249000000000137
+  },
+  {
+    "seed": 1,
+    "variant": "fixed",
+    "status": "completed",
+    "metrics": {
+      "events": [],
+      "spikes": 26,
+      "cells": 8,
+      "edges": 0
+    },
+    "ms": 2.1798
+  },
+  {
+    "seed": 1,
+    "variant": "development",
+    "status": "completed",
+    "metrics": {
+      "events": [
+        {
+          "tick": 16,
+          "kind": "neurogenesis",
+          "source": "C2",
+          "id": "N1"
+        },
+        {
+          "tick": 32,
+          "kind": "neurogenesis",
+          "source": "C1",
+          "id": "N2"
+        },
+        {
+          "tick": 48,
+          "kind": "neurogenesis",
+          "source": "C2",
+          "id": "N3"
+        },
+        {
+          "tick": 64,
+          "kind": "neurogenesis",
+          "source": "C1",
+          "id": "N4"
+        },
+        {
+          "tick": 80,
+          "kind": "neurogenesis",
+          "source": "N2",
+          "id": "N5"
+        },
+        {
+          "tick": 96,
+          "kind": "neurogenesis",
+          "source": "N5",
+          "id": "N6"
+        },
+        {
+          "tick": 112,
+          "kind": "growth"
+        },
+        {
+          "tick": 128,
+          "kind": "growth"
+        }
+      ],
+      "spikes": 53,
+      "cells": 14,
+      "edges": 8
+    },
+    "ms": 9.5454
+  },
+  {
+    "seed": 2,
+    "variant": "linear",
+    "status": "completed",
+    "metrics": {
+      "testMse": 0.00007714188265037908,
+      "spikes": 822,
+      "updates": 256,
+      "carrierTicks": 5120,
+      "decoderWeights": [
+        0.42102313496416344,
+        0.8791981579500641
+      ]
+    },
+    "ms": 18.668599999999998
+  },
+  {
+    "seed": 2,
+    "variant": "pulse",
+    "status": "completed",
+    "metrics": {
+      "testMse": 0.05199776824883903,
+      "spikes": 822,
+      "updates": 256,
+      "carrierTicks": 5120,
+      "decoderWeights": [
+        0.8130978848320027,
+        0.5069945634527258
+      ]
+    },
+    "ms": 14.183899999999994
+  },
+  {
+    "seed": 2,
+    "variant": "hybrid",
+    "status": "completed",
+    "metrics": {
+      "testMse": 0.07314159115385575,
+      "spikes": 822,
+      "updates": 256,
+      "carrierTicks": 5120,
+      "decoderWeights": [
+        0.8102014514855851,
+        1.0129749432896884
+      ]
+    },
+    "ms": 14.327499999999986
+  },
+  {
+    "seed": 2,
+    "variant": "reactive",
+    "status": "completed",
+    "metrics": {
+      "reward": -5,
+      "arrival": 3,
+      "ticks": 16
+    },
+    "ms": 0.34619999999995343
+  },
+  {
+    "seed": 2,
+    "variant": "planning",
+    "status": "completed",
+    "metrics": {
+      "reward": -18,
+      "arrival": 5,
+      "ticks": 16
+    },
+    "ms": 0.320699999999988
+  },
+  {
+    "seed": 2,
+    "variant": "fixed",
+    "status": "completed",
+    "metrics": {
+      "events": [],
+      "spikes": 28,
+      "cells": 8,
+      "edges": 0
+    },
+    "ms": 0.9333000000000311
+  },
+  {
+    "seed": 2,
+    "variant": "development",
+    "status": "completed",
+    "metrics": {
+      "events": [
+        {
+          "tick": 16,
+          "kind": "neurogenesis",
+          "source": "C1",
+          "id": "N1"
+        },
+        {
+          "tick": 32,
+          "kind": "neurogenesis",
+          "source": "C2",
+          "id": "N2"
+        },
+        {
+          "tick": 48,
+          "kind": "neurogenesis",
+          "source": "N1",
+          "id": "N3"
+        },
+        {
+          "tick": 64,
+          "kind": "neurogenesis",
+          "source": "C2",
+          "id": "N4"
+        },
+        {
+          "tick": 80,
+          "kind": "neurogenesis",
+          "source": "N3",
+          "id": "N5"
+        },
+        {
+          "tick": 96,
+          "kind": "neurogenesis",
+          "source": "C1",
+          "id": "N6"
+        },
+        {
+          "tick": 112,
+          "kind": "growth"
+        },
+        {
+          "tick": 128,
+          "kind": "growth"
+        }
+      ],
+      "spikes": 55,
+      "cells": 14,
+      "edges": 8
+    },
+    "ms": 4.690600000000018
+  },
+  {
+    "seed": 3,
+    "variant": "linear",
+    "status": "completed",
+    "metrics": {
+      "testMse": 0.00004059282655894927,
+      "spikes": 719,
+      "updates": 256,
+      "carrierTicks": 5120,
+      "decoderWeights": [
+        0.4147111108100348,
+        0.8850986572157173
+      ]
+    },
+    "ms": 13.160799999999995
+  },
+  {
+    "seed": 3,
+    "variant": "pulse",
+    "status": "completed",
+    "metrics": {
+      "testMse": 0.04250972577369183,
+      "spikes": 719,
+      "updates": 256,
+      "carrierTicks": 5120,
+      "decoderWeights": [
+        0.8768878225733449,
+        0.550598163126548
+      ]
+    },
+    "ms": 11.816599999999994
+  },
+  {
+    "seed": 3,
+    "variant": "hybrid",
+    "status": "completed",
+    "metrics": {
+      "testMse": 0.0701064148623141,
+      "spikes": 719,
+      "updates": 256,
+      "carrierTicks": 5120,
+      "decoderWeights": [
+        0.8489756037870368,
+        1.0087231241474148
+      ]
+    },
+    "ms": 11.886799999999994
+  },
+  {
+    "seed": 3,
+    "variant": "reactive",
+    "status": "completed",
+    "metrics": {
+      "reward": -14,
+      "arrival": 4,
+      "ticks": 16
+    },
+    "ms": 0.16890000000000782
+  },
+  {
+    "seed": 3,
+    "variant": "planning",
+    "status": "completed",
+    "metrics": {
+      "reward": -14,
+      "arrival": 4,
+      "ticks": 16
+    },
+    "ms": 0.2714000000000283
+  },
+  {
+    "seed": 3,
+    "variant": "fixed",
+    "status": "completed",
+    "metrics": {
+      "events": [],
+      "spikes": 29,
+      "cells": 8,
+      "edges": 0
+    },
+    "ms": 0.9209000000000174
+  },
+  {
+    "seed": 3,
+    "variant": "development",
+    "status": "completed",
+    "metrics": {
+      "events": [
+        {
+          "tick": 16,
+          "kind": "neurogenesis",
+          "source": "C2",
+          "id": "N1"
+        },
+        {
+          "tick": 32,
+          "kind": "neurogenesis",
+          "source": "N1",
+          "id": "N2"
+        },
+        {
+          "tick": 48,
+          "kind": "neurogenesis",
+          "source": "N2",
+          "id": "N3"
+        },
+        {
+          "tick": 64,
+          "kind": "neurogenesis",
+          "source": "N1",
+          "id": "N4"
+        },
+        {
+          "tick": 80,
+          "kind": "neurogenesis",
+          "source": "N4",
+          "id": "N5"
+        },
+        {
+          "tick": 96,
+          "kind": "neurogenesis",
+          "source": "C2",
+          "id": "N6"
+        },
+        {
+          "tick": 112,
+          "kind": "growth"
+        },
+        {
+          "tick": 128,
+          "kind": "growth"
+        }
+      ],
+      "spikes": 53,
+      "cells": 14,
+      "edges": 8
+    },
+    "ms": 5.739200000000039
+  },
+  {
+    "seed": 4,
+    "variant": "linear",
+    "status": "completed",
+    "metrics": {
+      "testMse": 0.00004017229055683336,
+      "spikes": 760,
+      "updates": 256,
+      "carrierTicks": 5120,
+      "decoderWeights": [
+        0.4153940473733661,
+        0.8851506971403533
+      ]
+    },
+    "ms": 15.342799999999954
+  },
+  {
+    "seed": 4,
+    "variant": "pulse",
+    "status": "completed",
+    "metrics": {
+      "testMse": 0.05353081064362235,
+      "spikes": 760,
+      "updates": 256,
+      "carrierTicks": 5120,
+      "decoderWeights": [
+        0.8735997583052952,
+        0.6268951122772689
+      ]
+    },
+    "ms": 13.902799999999957
+  },
+  {
+    "seed": 4,
+    "variant": "hybrid",
+    "status": "completed",
+    "metrics": {
+      "testMse": 0.06543292205398571,
+      "spikes": 760,
+      "updates": 256,
+      "carrierTicks": 5120,
+      "decoderWeights": [
+        0.8717711465611908,
+        1.0388855365379763
+      ]
+    },
+    "ms": 14.61179999999996
+  },
+  {
+    "seed": 4,
+    "variant": "reactive",
+    "status": "completed",
+    "metrics": {
+      "reward": -30,
+      "arrival": 5,
+      "ticks": 16
+    },
+    "ms": 0.2747999999999706
+  },
+  {
+    "seed": 4,
+    "variant": "planning",
+    "status": "completed",
+    "metrics": {
+      "reward": -71,
+      "arrival": 7,
+      "ticks": 16
+    },
+    "ms": 0.2718999999999596
+  },
+  {
+    "seed": 4,
+    "variant": "fixed",
+    "status": "completed",
+    "metrics": {
+      "events": [],
+      "spikes": 33,
+      "cells": 8,
+      "edges": 0
+    },
+    "ms": 1.1048999999999864
+  },
+  {
+    "seed": 4,
+    "variant": "development",
+    "status": "completed",
+    "metrics": {
+      "events": [
+        {
+          "tick": 16,
+          "kind": "neurogenesis",
+          "source": "C1",
+          "id": "N1"
+        },
+        {
+          "tick": 32,
+          "kind": "neurogenesis",
+          "source": "C1",
+          "id": "N2"
+        },
+        {
+          "tick": 48,
+          "kind": "neurogenesis",
+          "source": "C1",
+          "id": "N3"
+        },
+        {
+          "tick": 64,
+          "kind": "neurogenesis",
+          "source": "N2",
+          "id": "N4"
+        },
+        {
+          "tick": 80,
+          "kind": "neurogenesis",
+          "source": "C1",
+          "id": "N5"
+        },
+        {
+          "tick": 96,
+          "kind": "neurogenesis",
+          "source": "N1",
+          "id": "N6"
+        },
+        {
+          "tick": 112,
+          "kind": "growth"
+        },
+        {
+          "tick": 128,
+          "kind": "growth"
+        }
+      ],
+      "spikes": 69,
+      "cells": 14,
+      "edges": 8
+    },
+    "ms": 4.256799999999998
+  },
+  {
+    "seed": 5,
+    "variant": "linear",
+    "status": "completed",
+    "metrics": {
+      "testMse": 0.00010342674636687329,
+      "spikes": 709,
+      "updates": 256,
+      "carrierTicks": 5120,
+      "decoderWeights": [
+        0.42253641586597424,
+        0.8781441265795324
+      ]
+    },
+    "ms": 11.972299999999962
+  },
+  {
+    "seed": 5,
+    "variant": "pulse",
+    "status": "completed",
+    "metrics": {
+      "testMse": 0.04158498559830827,
+      "spikes": 709,
+      "updates": 256,
+      "carrierTicks": 5120,
+      "decoderWeights": [
+        0.8081246090931793,
+        0.595449438965909
+      ]
+    },
+    "ms": 12.020899999999983
+  },
+  {
+    "seed": 5,
+    "variant": "hybrid",
+    "status": "completed",
+    "metrics": {
+      "testMse": 0.07557758371219288,
+      "spikes": 709,
+      "updates": 256,
+      "carrierTicks": 5120,
+      "decoderWeights": [
+        0.9011415700933442,
+        0.9272004165967503
+      ]
+    },
+    "ms": 11.812599999999975
+  },
+  {
+    "seed": 5,
+    "variant": "reactive",
+    "status": "completed",
+    "metrics": {
+      "reward": -55,
+      "arrival": 6,
+      "ticks": 16
+    },
+    "ms": 0.2833999999999719
+  },
+  {
+    "seed": 5,
+    "variant": "planning",
+    "status": "completed",
+    "metrics": {
+      "reward": -55,
+      "arrival": 6,
+      "ticks": 16
+    },
+    "ms": 0.2726999999999862
+  },
+  {
+    "seed": 5,
+    "variant": "fixed",
+    "status": "completed",
+    "metrics": {
+      "events": [],
+      "spikes": 37,
+      "cells": 8,
+      "edges": 0
+    },
+    "ms": 1.156000000000006
+  },
+  {
+    "seed": 5,
+    "variant": "development",
+    "status": "completed",
+    "metrics": {
+      "events": [
+        {
+          "tick": 16,
+          "kind": "neurogenesis",
+          "source": "C2",
+          "id": "N1"
+        },
+        {
+          "tick": 32,
+          "kind": "neurogenesis",
+          "source": "C2",
+          "id": "N2"
+        },
+        {
+          "tick": 48,
+          "kind": "neurogenesis",
+          "source": "C2",
+          "id": "N3"
+        },
+        {
+          "tick": 64,
+          "kind": "neurogenesis",
+          "source": "N3",
+          "id": "N4"
+        },
+        {
+          "tick": 80,
+          "kind": "neurogenesis",
+          "source": "C2",
+          "id": "N5"
+        },
+        {
+          "tick": 96,
+          "kind": "neurogenesis",
+          "source": "N2",
+          "id": "N6"
+        },
+        {
+          "tick": 112,
+          "kind": "growth"
+        },
+        {
+          "tick": 128,
+          "kind": "growth"
+        }
+      ],
+      "spikes": 61,
+      "cells": 14,
+      "edges": 8
+    },
+    "ms": 3.6119999999999663
+  }
+]

@@ -1,0 +1,165 @@
+{
+  "format": "slat/1",
+  "title": "Transformer transparency",
+  "tick": 0,
+  "cells": [
+    {
+      "id": "A1",
+      "type": "constant",
+      "label": "Token 1",
+      "value": [
+        1,
+        0.2
+      ]
+    },
+    {
+      "id": "B1",
+      "type": "formula",
+      "label": "Scaled scores",
+      "formula": "=VEC(DOT(A1,A1)/1.4142135623730951,DOT(A1,A2)/1.4142135623730951)"
+    },
+    {
+      "id": "C1",
+      "type": "formula",
+      "label": "Attention weights",
+      "formula": "=SOFTMAX(B1)"
+    },
+    {
+      "id": "D1",
+      "type": "formula",
+      "label": "Attention + residual",
+      "formula": "=AT(A1,0)+AT(C1,0)*AT(A1,0)+AT(C1,1)*AT(A2,0)"
+    },
+    {
+      "id": "E1",
+      "type": "formula",
+      "label": "Attention + residual",
+      "formula": "=AT(A1,1)+AT(C1,0)*AT(A1,1)+AT(C1,1)*AT(A2,1)"
+    },
+    {
+      "id": "F1",
+      "type": "formula",
+      "label": "Centered coordinate",
+      "formula": "=(D1-E1)/2"
+    },
+    {
+      "id": "G1",
+      "type": "formula",
+      "label": "Layer norm",
+      "formula": "=F1/SQRT(F1*F1+0.00001)"
+    },
+    {
+      "id": "H1",
+      "type": "formula",
+      "label": "FFN hidden",
+      "formula": "=RELU(G1*0.7+0.1)"
+    },
+    {
+      "id": "I1",
+      "type": "formula",
+      "label": "Residual difference",
+      "formula": "=G1+0.4*H1"
+    },
+    {
+      "id": "J1",
+      "type": "formula",
+      "label": "Encoder output",
+      "formula": "=VEC(I1/SQRT(I1*I1+0.00001),-I1/SQRT(I1*I1+0.00001))"
+    },
+    {
+      "id": "A2",
+      "type": "constant",
+      "label": "Token 2",
+      "value": [
+        0.3,
+        0.9
+      ]
+    },
+    {
+      "id": "B2",
+      "type": "formula",
+      "label": "Scaled scores",
+      "formula": "=VEC(DOT(A2,A1)/1.4142135623730951,DOT(A2,A2)/1.4142135623730951)"
+    },
+    {
+      "id": "C2",
+      "type": "formula",
+      "label": "Attention weights",
+      "formula": "=SOFTMAX(B2)"
+    },
+    {
+      "id": "D2",
+      "type": "formula",
+      "label": "Attention + residual",
+      "formula": "=AT(A2,0)+AT(C2,0)*AT(A1,0)+AT(C2,1)*AT(A2,0)"
+    },
+    {
+      "id": "E2",
+      "type": "formula",
+      "label": "Attention + residual",
+      "formula": "=AT(A2,1)+AT(C2,0)*AT(A1,1)+AT(C2,1)*AT(A2,1)"
+    },
+    {
+      "id": "F2",
+      "type": "formula",
+      "label": "Centered coordinate",
+      "formula": "=(D2-E2)/2"
+    },
+    {
+      "id": "G2",
+      "type": "formula",
+      "label": "Layer norm",
+      "formula": "=F2/SQRT(F2*F2+0.00001)"
+    },
+    {
+      "id": "H2",
+      "type": "formula",
+      "label": "FFN hidden",
+      "formula": "=RELU(G2*0.7+0.1)"
+    },
+    {
+      "id": "I2",
+      "type": "formula",
+      "label": "Residual difference",
+      "formula": "=G2+0.4*H2"
+    },
+    {
+      "id": "J2",
+      "type": "formula",
+      "label": "Encoder output",
+      "formula": "=VEC(I2/SQRT(I2*I2+0.00001),-I2/SQRT(I2*I2+0.00001))"
+    }
+  ],
+  "edges": [],
+  "outputs": {
+    "A1": [
+      1,
+      0.2
+    ],
+    "B1": 0,
+    "C1": 0,
+    "D1": 0,
+    "E1": 0,
+    "F1": 0,
+    "G1": 0,
+    "H1": 0,
+    "I1": 0,
+    "J1": 0,
+    "A2": [
+      0.3,
+      0.9
+    ],
+    "B2": 0,
+    "C2": 0,
+    "D2": 0,
+    "E2": 0,
+    "F2": 0,
+    "G2": 0,
+    "H2": 0,
+    "I2": 0,
+    "J2": 0
+  },
+  "membrane": {},
+  "refractory": {},
+  "events": []
+}

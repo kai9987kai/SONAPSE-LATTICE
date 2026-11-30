@@ -1,0 +1,1762 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-untrained-1",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "untrained",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 1,
+    "baseline_identity": null,
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.065Z",
+    "end_timestamp": "2026-11-30T20:44:09.077Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "accuracy": 0.5,
+      "mse": 1.7012573648223221
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-sgd-1",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "sgd",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 1,
+    "baseline_identity": "untrained",
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.077Z",
+    "end_timestamp": "2026-11-30T20:44:09.108Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 2000,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "accuracy": 1.0,
+      "mse": 0.0055054890315363
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-random-1",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "random",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 1,
+    "baseline_identity": null,
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.108Z",
+    "end_timestamp": "2026-11-30T20:44:09.122Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "test_mse": 1.5315451306630168
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-evolution-1",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "evolution",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 1,
+    "baseline_identity": "random",
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.122Z",
+    "end_timestamp": "2026-11-30T20:44:09.129Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "test_mse": 4.8633743449828514e-32
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-plastic-1",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "plastic",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 1,
+    "baseline_identity": "fixed",
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.129Z",
+    "end_timestamp": "2026-11-30T20:44:09.141Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "spikes": 446.0,
+      "readout": -0.2732784161759077
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-fixed-1",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "fixed",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 1,
+    "baseline_identity": null,
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.141Z",
+    "end_timestamp": "2026-11-30T20:44:09.147Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "spikes": 445.0,
+      "readout": -0.2732784161759077
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-untrained-2",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "untrained",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 2,
+    "baseline_identity": null,
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.147Z",
+    "end_timestamp": "2026-11-30T20:44:09.148Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "accuracy": 0.5,
+      "mse": 1.1913667007384157
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-sgd-2",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "sgd",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 2,
+    "baseline_identity": "untrained",
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.148Z",
+    "end_timestamp": "2026-11-30T20:44:09.169Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 2000,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "accuracy": 1.0,
+      "mse": 0.0054366114011824935
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-random-2",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "random",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 2,
+    "baseline_identity": null,
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.169Z",
+    "end_timestamp": "2026-11-30T20:44:09.181Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "test_mse": 3.977847805969803e-32
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-evolution-2",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "evolution",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 2,
+    "baseline_identity": "random",
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.181Z",
+    "end_timestamp": "2026-11-30T20:44:09.186Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "test_mse": 0.0
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-plastic-2",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "plastic",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 2,
+    "baseline_identity": "fixed",
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.186Z",
+    "end_timestamp": "2026-11-30T20:44:09.195Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "spikes": 453.0,
+      "readout": -0.2732784161759077
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-fixed-2",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "fixed",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 2,
+    "baseline_identity": null,
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.195Z",
+    "end_timestamp": "2026-11-30T20:44:09.201Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "spikes": 449.0,
+      "readout": -0.2732784161759077
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-untrained-3",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "untrained",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 3,
+    "baseline_identity": null,
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.201Z",
+    "end_timestamp": "2026-11-30T20:44:09.201Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "accuracy": 0.5,
+      "mse": 1.5449630381561952
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-sgd-3",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "sgd",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 3,
+    "baseline_identity": "untrained",
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.201Z",
+    "end_timestamp": "2026-11-30T20:44:09.217Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 2000,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "accuracy": 0.75,
+      "mse": 0.5297917221346662
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-random-3",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "random",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 3,
+    "baseline_identity": null,
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.217Z",
+    "end_timestamp": "2026-11-30T20:44:09.224Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "test_mse": 1.2514252611512022
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-evolution-3",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "evolution",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 3,
+    "baseline_identity": "random",
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.224Z",
+    "end_timestamp": "2026-11-30T20:44:09.229Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "test_mse": 0.0
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-plastic-3",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "plastic",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 3,
+    "baseline_identity": "fixed",
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.229Z",
+    "end_timestamp": "2026-11-30T20:44:09.234Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "spikes": 465.0,
+      "readout": -0.2732784161759077
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-fixed-3",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "fixed",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 3,
+    "baseline_identity": null,
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.234Z",
+    "end_timestamp": "2026-11-30T20:44:09.240Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "spikes": 465.0,
+      "readout": -0.2732784161759077
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-untrained-4",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "untrained",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 4,
+    "baseline_identity": null,
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.240Z",
+    "end_timestamp": "2026-11-30T20:44:09.241Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "accuracy": 0.5,
+      "mse": 1.0043244195218266
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-sgd-4",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "sgd",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 4,
+    "baseline_identity": "untrained",
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.241Z",
+    "end_timestamp": "2026-11-30T20:44:09.259Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 2000,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "accuracy": 1.0,
+      "mse": 0.004077950901836628
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-random-4",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "random",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 4,
+    "baseline_identity": null,
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.259Z",
+    "end_timestamp": "2026-11-30T20:44:09.269Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "test_mse": 1.5014435327315432
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-evolution-4",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "evolution",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 4,
+    "baseline_identity": "random",
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.269Z",
+    "end_timestamp": "2026-11-30T20:44:09.274Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "test_mse": 0.0
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-plastic-4",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "plastic",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 4,
+    "baseline_identity": "fixed",
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.274Z",
+    "end_timestamp": "2026-11-30T20:44:09.279Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "spikes": 476.0,
+      "readout": 0.7331453615489083
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-fixed-4",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "fixed",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 4,
+    "baseline_identity": null,
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.279Z",
+    "end_timestamp": "2026-11-30T20:44:09.283Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "spikes": 476.0,
+      "readout": 0.47738858958955177
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-untrained-5",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "untrained",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 5,
+    "baseline_identity": null,
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.283Z",
+    "end_timestamp": "2026-11-30T20:44:09.284Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "accuracy": 0.5,
+      "mse": 1.625069963173297
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-sgd-5",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "sgd",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 5,
+    "baseline_identity": "untrained",
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.284Z",
+    "end_timestamp": "2026-11-30T20:44:09.298Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 2000,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "accuracy": 1.0,
+      "mse": 0.009792669183974903
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-random-5",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "random",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 5,
+    "baseline_identity": null,
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.298Z",
+    "end_timestamp": "2026-11-30T20:44:09.305Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "test_mse": 0.0
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-evolution-5",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "evolution",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 5,
+    "baseline_identity": "random",
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.305Z",
+    "end_timestamp": "2026-11-30T20:44:09.310Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "test_mse": 5.804271369897032e-32
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-plastic-5",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "plastic",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 5,
+    "baseline_identity": "fixed",
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.310Z",
+    "end_timestamp": "2026-11-30T20:44:09.315Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "spikes": 486.0,
+      "readout": 0.7426017719649505
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "experiment_id": "lattice-e8b49705412708c7-fixed-5",
+    "parent_experiment_ids": [],
+    "project_id": "sonapse-lattice",
+    "programme": "sonapse",
+    "repository_url": "",
+    "git_revision": null,
+    "source_modified": false,
+    "adapter_version": "0.1.0",
+    "protocol": "lattice-smoke-v1",
+    "hypothesis": null,
+    "architecture_identity": "fixed",
+    "dataset_identity": null,
+    "dataset_revision": null,
+    "training_config": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "epochs": 500,
+      "candidates": 96,
+      "ticks": 1000
+    },
+    "random_seed": 5,
+    "baseline_identity": null,
+    "hardware_info": {},
+    "dependency_versions": {
+      "node": "v24.13.1"
+    },
+    "start_timestamp": "2026-11-30T20:44:09.315Z",
+    "end_timestamp": "2026-11-30T20:44:09.320Z",
+    "status": "completed",
+    "runtime_tier": "smoke",
+    "computational_budget": {},
+    "training_steps": 0,
+    "environment_interactions": 0,
+    "evaluation_metrics": {
+      "spikes": 486.0,
+      "readout": 0.47738858958955177
+    },
+    "metric_definitions": {},
+    "sonapse_telemetry": null,
+    "supermix_telemetry": null,
+    "raw_artifact_refs": [
+      "smoke-1796071449326.json"
+    ],
+    "checkpoint_refs": [],
+    "statistical_results": {},
+    "failure_classifications": [],
+    "known_limitations": [
+      "Tiny synthetic CPU study. See experimental protocols."
+    ],
+    "evidence_quality": "raw_experimental_artifact",
+    "integrity_hash": null
+  }
+]

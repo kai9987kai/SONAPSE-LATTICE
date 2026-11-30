@@ -1,0 +1,423 @@
+[
+  {
+    "repository": "SONAPSE-central",
+    "branches": [
+      "main"
+    ],
+    "commit": "fe72a00265b1f47969e59494293230f97b5d6499",
+    "license_files": [],
+    "license_heading": null,
+    "documentation": "# SONAPSE-CENTRAL **Owner:** Kai Piper (`kai9987kai`) **Shared Infrastructure:** `nexus-research>=0.1.0` ## Scope SONAPSE-CENTRAL is the longitudinal research programme for: - Connectome research & synthetic neurons - Structural plasticity, pruning, and neurogenesis - Dual-soma axonal grafts & dendritic integration - Neuromodulation, developmental intelligence, and computationa",
+    "source": "research/campaign_iii/graftbrain_study.py",
+    "declarations": [
+      "def main():"
+    ]
+  },
+  {
+    "repository": "SUPERMIX-central",
+    "branches": [
+      "main"
+    ],
+    "commit": "585419dc9a4a246cfcce0b4dea795ad70042daca",
+    "license_files": [],
+    "license_heading": null,
+    "documentation": "# SUPERMIX-CENTRAL **Owner:** Kai Piper (`kai9987kai`) **Shared Infrastructure:** `nexus-research>=0.1.0` ## Scope SUPERMIX-CENTRAL is the longitudinal research programme for: - Machine-learning architectures & Mixture-of-Experts (MoE) routing - Model training, continuation, grafting, and distillation - Specialist model communication & continual learning - Failure-guided learni",
+    "source": "research/campaign_ii/router_shift.py",
+    "declarations": [
+      "def make_heterogeneous_dataset(seed_val: int, n_per_domain: int = 160) -> Tuple[torch.Tensor, torch.Tensor, torch.Tensor]:",
+      "def experiment(seed, arm):"
+    ]
+  },
+  {
+    "repository": "SONAPSE-CONNECTOME",
+    "branches": [
+      "main"
+    ],
+    "commit": "a2be712a4fe0dac8e360069edc7740b4e9e37595",
+    "license_files": [
+      "LICENSE"
+    ],
+    "license_heading": "MIT License",
+    "documentation": "# SONAPSE\u2013CONNECTOME **SONAPSE\u2013CONNECTOME** is a multiscale computational neuroscience and human connectomics simulation platform inspired by the **Human Connectome Project (HCP)** and built around the extensible **Sonapse** multi-soma neural computation architecture. > **Research Integrity Notice**: This repository implements a computational research model constrained by scien",
+    "source": "sonapse_connectome/api/routes.py",
+    "declarations": [
+      "class RuntimeSession:",
+      "def create_api_router(session: RuntimeSession) -> APIRouter:"
+    ]
+  },
+  {
+    "repository": "SONAPSE-ORIGIN",
+    "branches": [
+      "main"
+    ],
+    "commit": "888b4ea187e9081efc307ecf30f5a2f8d2bab829",
+    "license_files": [
+      "LICENSE"
+    ],
+    "license_heading": "MIT License",
+    "documentation": "--- license: apache-2.0 tags: - computational-neuroscience - artificial-intelligence - complex-systems - consciousness-theories - dynamical-systems - scientific-research - python - map-elites - active-inference --- # SONAPSE-ORIGIN **Autonomous Discovery of Neural Organisation, Homeostasis, Emergent Cognition and Consciousness-Relevant Dynamics** [![Python 3.11+](https://img.sh",
+    "source": "sonapse_origin/adapters/model_router.py",
+    "declarations": [
+      "class SupermixModelRouter:"
+    ]
+  },
+  {
+    "repository": "SONAPSE-SCX",
+    "branches": [
+      "main"
+    ],
+    "commit": "2c836e2b4fd18bf5999039e5376dbf1b841b054a",
+    "license_files": [
+      "LICENSE"
+    ],
+    "license_heading": "MIT License",
+    "documentation": "# SONAPSE-SCX **SONAPSE Connectome Exchange and Checkpoint Format**, file extension `.scx`, specification **SCX 1.0**, reference implementation `sonapse_scx` 1.0.0 (Python \u2265 3.10). SCX stores a computational nervous system so that it can be saved, inspected, modified, trained, evolved, merged and **resumed**. That means more than its topology and weights. It also stores the cel",
+    "source": "examples/basic_connectome.py",
+    "declarations": []
+  },
+  {
+    "repository": "SONAPSE-MORPHOGENESIS",
+    "branches": [
+      "dependabot/github_actions/actions/checkout-7.0.1",
+      "dependabot/github_actions/actions/setup-python-7.1.0",
+      "dependabot/github_actions/actions/upload-artifact-7.0.2",
+      "main"
+    ],
+    "commit": "3c1975baac0b2dc44a40d5be3e561885cb518bf2",
+    "license_files": [
+      "LICENSE"
+    ],
+    "license_heading": "Apache License",
+    "documentation": "--- language: - en tags: - connectome - neuromorphic - weight-space-programming - continual-learning - pytorch - neurogenesis - homeostasis - dual-process-reasoning license: apache-2.0 --- # SONAPSE MORPHOGENESIS v2.0 ## Autonomous Developmental Connectome Intelligence, Synthetic Neuroscience & OMNI Max Mode > **Unified Platform v2.0.0 built on `Sonapse-LAB` (`0.3.0`):** Adds 1",
+    "source": "synapse/graft_bus.py",
+    "declarations": [
+      "class NeuralGraftProtocol(ABC):",
+      "class SANCFBusChannel(NeuralGraftProtocol):",
+      "class NeuroWaveX2BusChannel(NeuralGraftProtocol):",
+      "class CrossGraftBusChannel(NeuralGraftProtocol):",
+      "class AetherBridgeBusChannel(NeuralGraftProtocol):",
+      "class GraftBusStepOutput:",
+      "class NeuralGraftCommunicationBus(nn.Module):"
+    ]
+  },
+  {
+    "repository": "SONAPSE-RECURSION",
+    "branches": [
+      "main",
+      "release/dreaming"
+    ],
+    "commit": "67753d7bd0156a0722649794a1dad93d6142e768",
+    "license_files": [
+      "LICENSE"
+    ],
+    "license_heading": "MIT License",
+    "documentation": "# SONAPSE-RECURSION A CPU research laboratory for testing whether a learned neural transition can maintain another system's state, and whether a host can use the resulting computation. The first release measures autonomous emulation, fixed-resource grafts, nested state, interruptions and simulated communication. **Open [the standalone laboratory](web/index.html)** directly from",
+    "source": "sonapse_recursion/grafts.py",
+    "declarations": [
+      "class Specification:",
+      "class Grafts:"
+    ]
+  },
+  {
+    "repository": "SONAPSE-ONEIRIS",
+    "branches": [
+      "main"
+    ],
+    "commit": "941675510fc2b5bec17d763f97f879a3acdd1736",
+    "license_files": [
+      "LICENSE"
+    ],
+    "license_heading": "MIT License",
+    "documentation": "# SONAPSE-ONEIRIS An offline research observatory for studying whether remembered transitions and recurrent internal rollouts improve external action selection. The trained demonstration imagines the motion of a point in a bounded inertial arena. Five separately observable recurrent populations exchange learned signals. A CPU can execute the full demonstration. **Pilot finding.",
+    "source": "sonapse_oneiris/adapters.py",
+    "declarations": [
+      "class OnnxVisualEncoder:",
+      "def encoder_graph(arrays):"
+    ]
+  },
+  {
+    "repository": "SONAPSE-FRACTAL",
+    "branches": [
+      "main"
+    ],
+    "commit": "34350b3813675bbe717de05ea559c489c7989436",
+    "license_files": [
+      "LICENSE"
+    ],
+    "license_heading": "MIT License",
+    "documentation": "# SONAPSE \u2014 Fractal Connectome Laboratory An offline, single-file research simulator exploring embodied agents controlled by adaptive neural connectomes with configurable fractal-inspired topologies. ## Run Open `sonapse_embodied_world_lab.html` in a modern browser. The simulation is self-contained and requires no build step, server, package manager, or external assets. ## Rese"
+  },
+  {
+    "repository": "SONAPSE-NEXUS",
+    "inspection_error": "gh: Not Found (HTTP 404)"
+  },
+  {
+    "repository": "NEUROWEAVE-LAB",
+    "branches": [
+      "main"
+    ],
+    "commit": "65291a02245bd5c1b411232645d20c12cdd6738b",
+    "license_files": [
+      "LICENSE"
+    ],
+    "license_heading": "MIT License",
+    "documentation": "# NEUROWEAVE LAB 0.4.0 **A local-first synthetic connectome workbench for multi-compartment neurons, structural representation, adaptive learning, embodied control and portable model export.** NEUROWEAVE is an independent research prototype informed by four Fly-Brain Hub projects, the user's Sonapse-LAB and ODDITY-LAB work. It is not a merge of those repositories and does not c"
+  },
+  {
+    "repository": "NEUROWEAVE-N1",
+    "branches": [
+      "main"
+    ],
+    "commit": "1588d0ce0c910932bf74d4190251ce9957ad2ae8",
+    "license_files": [
+      "LICENSE"
+    ],
+    "license_heading": "MIT License",
+    "documentation": "# NEUROWEAVE-N1: Virtual Engineering Laboratory for Analogue & Hybrid Neural Hardware **Version:** `0.1.0` | **Licence:** MIT | **Status:** Software-Only Virtual Engineering Laboratory (No Physical Hardware Built) `NEUROWEAVE-N1` translates the custom **4-dendrite, 6-soma-channel** NEUROWEAVE/Sonapse neuron architecture into parameterised 3.3 V virtual analogue/hybrid circuits,",
+    "source": "src/neuroweave_n1/connectome.py",
+    "declarations": [
+      "class SignalPacket:",
+      "class MicroConnectome:",
+      "def estimate_routing_scaling("
+    ]
+  },
+  {
+    "repository": "NEUROWEAVE-ANALOG",
+    "branches": [
+      "main"
+    ],
+    "commit": "2882133116cddbd6e03025d15833988a78e1d616",
+    "license_files": [
+      "LICENSE"
+    ],
+    "license_heading": "MIT License",
+    "documentation": "# NEUROWEAVE-ANALOG **A research programme for a pure-analogue neuromorphic mobile robot.** NEUROWEAVE-ANALOG translates a custom multi-compartment neuron and distributed connectome architecture into physical analogue electronic circuits and, ultimately, a mobile robotic platform. > **Status: architecture specification / pre-prototype.** The architecture and circuit mappings ar"
+  },
+  {
+    "repository": "NEURO-VIRTUAL",
+    "branches": [
+      "main"
+    ],
+    "commit": "02d32196504b97a2ea6b32007d2b16e24d14de4a",
+    "license_files": [
+      "LICENSE"
+    ],
+    "license_heading": "MIT License",
+    "documentation": "# NEURO-VIRTUAL: Cognitive Substrate Virtualisation & Nested Neural Computation **Version:** `0.1.0` | **License:** MIT | **Execution Mode:** CPU-First Reproducible Research Laboratory `NEURO-VIRTUAL` is a standalone experimental software laboratory investigating two coupled scientific questions: 1. **Learned Neural Emulation & Virtualisation (Modes A & B):** Can a recurrent ne",
+    "source": "src/neuro_virtual/connectome.py",
+    "declarations": [
+      "def build_tier1_microcircuit(kind: str = \"ring_attractor_cpg\", n_neurons: int = 12, seed: int = 42) -> ConnectomeGraph:",
+      "def load_larval_drosophila_json(json_path: Path, seed_for_untyped_signs: int = 101) -> ConnectomeGraph:",
+      "class FlyWireImporter:",
+      "def build_synthetic_flywire_scale_proxy(",
+      "class HumanConnectomeManifestImporter:",
+      "def build_synthetic_human_hierarchical_target(",
+      "class SparseConnectomeSimulator:"
+    ]
+  },
+  {
+    "repository": "NEUROGRAFT",
+    "branches": [
+      "codex/replay-learning-lab",
+      "main"
+    ],
+    "commit": "8c2444bc037e9c7eecd8c5177605bd0f70ca0edd",
+    "license_files": [
+      "LICENSE_MATRIX.md"
+    ],
+    "license_heading": "# Source terms and distribution boundaries",
+    "documentation": "--- library_name: pytorch tags: - connectome - graph-neural-networks - neuroscience - continual-learning - 3d-environment - qwen --- # NEUROGRAFT A local research instrument for connecting separate, provenance-preserving neural graphs through an artificial trainable routing layer. The working package includes typed sparse graphs, CSV and human-matrix importers, recurrent graph ",
+    "source": "neurograft/cli.py",
+    "declarations": [
+      "def _print(value):",
+      "def _bundle(path):",
+      "def _save(bundle, path):",
+      "def _manifest(path, input_path):",
+      "def parser():",
+      "def main(argv=None):"
+    ]
+  },
+  {
+    "repository": "SYNAPSE-X",
+    "branches": [
+      "main"
+    ],
+    "commit": "8d508069aab2cb3475f8420d2b4baa61385a638b",
+    "license_files": [
+      "LICENSE"
+    ],
+    "license_heading": "MIT License",
+    "documentation": "# SYNAPSE-X v1.0 **Adaptive Embodied Intelligence, Neurophysical Co-Evolution, Synthetic Sensory Organs and Regenerative Morphological Computing** SYNAPSE-X is a standalone, CPU-first scientific research laboratory built on Python 3.12 and Pymunk (Chipmunk2D) for investigating embodied intelligence as a coupled interaction between physical morphology, evolvable sensory organs, ",
+    "source": "src/synapse_x/body_schema/model.py",
+    "declarations": [
+      "class BodySchemaModel:"
+    ]
+  },
+  {
+    "repository": "Two-Soma-Neuron-Lab",
+    "branches": [
+      "main"
+    ],
+    "commit": "d622687507db657f75a82a5a652f4ca7e910b1cd",
+    "license_files": [
+      "LICENSE"
+    ],
+    "license_heading": "GNU GENERAL PUBLIC LICENSE",
+    "documentation": "# Two-Soma Neuron Lab **An interactive, browser-based experiment for dual-soma synthetic neurons and axonal feedback grafts.** This repository contains the **Sonapse-LAB DSAG Experiment 01 \u00b7 V2.0 Live** prototype, including the original seeded benchmark and the new live neural chamber. > **Research status:** exploratory computational simulation, **not** a biological neuron reco"
+  },
+  {
+    "repository": "CausalScope",
+    "inspection_error": "gh: Not Found (HTTP 404)"
+  },
+  {
+    "repository": "GenesisEngine",
+    "branches": [
+      "main"
+    ],
+    "commit": "a43099ef21e91b75b812e3eb883cb4f3813ab7c7",
+    "license_files": [
+      "LICENSE"
+    ],
+    "license_heading": "MIT License",
+    "documentation": "# Genesis Engine A local artificial-life laboratory where a compact regulatory genome develops into a multicellular body and nervous system, then lives, learns, reproduces and evolves in a 2D ecosystem. This is the first reference release of the [project plan](docs/original-project-plan.md). The renderer is separate from the deterministic Python core. It is an abstract syntheti",
+    "source": "web/app.js",
+    "declarations": [
+      "function enqueue(work) {",
+      "function showError(error) {",
+      "function clearError() {",
+      "function toast(message) {",
+      "function download(name, content, type = \"application/json\") {",
+      "function selected() {",
+      "function updateControls() {"
+    ]
+  },
+  {
+    "repository": "Supermix-Poseidon",
+    "branches": [
+      "codex/aura-tessera-mnemorph",
+      "codex/auto-improve-overnight",
+      "codex/causeway-holographic-chimera",
+      "codex/history-conditioned-control",
+      "codex/hyperion-morpheus-frontier",
+      "codex/molt-nexusflow-chronos",
+      "codex/odysseus-and-mco",
+      "kai9987kai-project-improvements",
+      "main"
+    ],
+    "commit": "b92654eec10ed54598bc48e21394875e055aba38",
+    "license_files": [
+      "LICENSE"
+    ],
+    "license_heading": "MIT License",
+    "documentation": "# Supermix Poseidon v3.14.0: Local Research Workbench [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Supermix--Poseidon-yellow)](https://huggingface.co/Kai9987kai/Supermix-Poseidon) [![GitHub](https://img.shields.io/badge/GitHub-Supermix--Poseidon-blue)](https://github.com/kai9987kai/Supermix-Poseidon) Poseidon is an experimental **cognitive AI workbench** combini",
+    "source": "poseidon/connectome.py",
+    "declarations": [
+      "class CircuitConfig:",
+      "def generate_authentic_connectome_topology(n_nodes: int = 256, density: float = 0.08, seed: int = 42) -> torch.Tensor:",
+      "def maslov_sneppen_edge_swap(adj: torch.Tensor, n_swaps: int = 4000, seed: int = 42) -> torch.Tensor:",
+      "def generate_erdos_renyi_control(n_nodes: int = 256, target_edges: int = 1000, seed: int = 42) -> torch.Tensor:",
+      "class ConnectomeRecurrentCell(nn.Module):",
+      "def compare_circuit_topologies(seq_len: int = 16, batch_size: int = 8, seed: int = 42) -> dict[str, dict[str, float]]:"
+    ]
+  },
+  {
+    "repository": "Supermix-Tether",
+    "branches": [
+      "main"
+    ],
+    "commit": "5edc921e94265dbb68d1a37bd989e3f45f01dbbd",
+    "license_files": [
+      "LICENSE"
+    ],
+    "license_heading": "MIT License",
+    "documentation": "# Supermix Tether [![Hugging Face Models](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-yellow)](https://huggingface.co/Kai9987kai/Supermix-Tether) A small CPU-local model for testing whether visual specialists change a receiver's answers in the right way, and whether a receiver can survive zero-shot majority specialist corruption using dark-knowledge forens",
+    "source": "tether/data.py",
+    "declarations": [
+      "def _integer(value: Any, name: str, minimum: int, maximum: int) -> int:",
+      "def _seed(seed: Any) -> int:",
+      "def _digest(array: np.ndarray) -> str:",
+      "def _long_vector(value: Any, name: str, *, upper: int | None = None) -> Tensor:",
+      "def load_digits_split(seed: int = 1729) -> dict[str, Any]:",
+      "def task_targets(digits: Tensor, operations: Tensor) -> Tensor:",
+      "def make_batch(posteriors: Tensor, labels: Tensor, indices: Tensor | Sequence[int],"
+    ]
+  },
+  {
+    "repository": "supermix-archimedes",
+    "branches": [
+      "main"
+    ],
+    "commit": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "license_files": [
+      "LICENSE"
+    ],
+    "license_heading": "MIT License",
+    "documentation": "# Supermix Archimedes **Supermix Archimedes** is an experimental multi-source neural model built by grafting, distilling, fine-tuning, and connecting multiple Supermix/Omni checkpoints with a learned 22-brain Fly Lab system. Rather than simply averaging weights, Archimedes integrates heterogeneous neural subsystems around the **Supermix v93** language-model trunk. [![Full Model",
+    "source": "archimedes/src/malecns_connectome.py",
+    "declarations": [
+      "def _mode(values: Iterable[Optional[str]], skip: Tuple[str, ...] = ()) -> Optional[str]:",
+      "def _reduce(keys: np.ndarray, weights: np.ndarray) -> Tuple[np.ndarray, np.ndarray]:",
+      "def load_types(data_dir: str) -> Dict[str, object]:",
+      "def aggregate_edges(",
+      "def _md5_b64(path: str) -> str:",
+      "def build(data_dir: str, output: str, verify_md5: bool = True) -> Dict[str, object]:",
+      "def load(path: str) -> Dict[str, np.ndarray]:"
+    ]
+  },
+  {
+    "repository": "Supermix-Aether",
+    "branches": [
+      "main"
+    ],
+    "commit": "d0c8411ddcdeced5fc5a60b3738ab36903d5ba7d",
+    "license_files": [
+      "LICENSE"
+    ],
+    "license_heading": "MIT License",
+    "documentation": "# SUPERMiX AETHER A CPU-local research lab for **NeuroWave-X**, the first milestone of the supplied AETHER architecture. It trains a sparse, 512-neuron model with seven communication controls, executes learned actions in a delayed-cue 3D navigation task, and preserves replayable experimental evidence. Version 0.3 advances the lab with: - **Computational Profiler & Resource Pari",
+    "source": "aether/evidence/receipts.py",
+    "declarations": [
+      "def _sha256(path):",
+      "def _reject_constant(value):",
+      "def _unique_object(pairs):",
+      "def _load_json(path):",
+      "def _canonical(value):",
+      "def _artifact_paths(root):",
+      "def _source_paths(root):"
+    ]
+  },
+  {
+    "repository": "SUPERMIX-ANTIPODE",
+    "branches": [
+      "main"
+    ],
+    "commit": "6199ad9ff06b3a7591839365b9546403fa05a634",
+    "license_files": [
+      "LICENSE"
+    ],
+    "license_heading": "Apache License",
+    "documentation": "# SUPERMIX-ANTIPODE **Failure-Driven Learning, Counterexamples, Verifiable Negative Memory, and Live Neural Steering** `SUPERMIX-ANTIPODE` is an independent, Apache-2.0 local research platform investigating whether explicitly learning from verified model failures\u2014incorrect answers, step-audited invalid reasoning steps, hallucinations, missed replanning, and sandboxed code execu",
+    "source": "src/supermix_antipode/core/checkpoint.py",
+    "declarations": [
+      "class SealedTestAccessError(RuntimeError):",
+      "class SealedTestGuard:",
+      "class _FinalEvalCtx:",
+      "def set_deterministic_seed(seed: int) -> None:",
+      "def state_dict_sha256(state_dict: Dict[str, torch.Tensor]) -> str:",
+      "class RollbackSnapshot:",
+      "def capture_rollback_snapshot("
+    ]
+  },
+  {
+    "repository": "NEXUS-Local-Workspace",
+    "branches": [
+      "main"
+    ],
+    "commit": "ddac1c1a3f3b232e8addb6cdee848becb8cc5293",
+    "license_files": [
+      "LICENSE"
+    ],
+    "license_heading": "MIT License",
+    "documentation": "# NEXUS \u2014 Local Intelligence Workspace NEXUS is a **single-file, local-first browser workspace** for managing actions, technical projects, career opportunities, study readiness, experiments, portfolio evidence, contextual knowledge and focused work. The application runs entirely in the browser from one HTML file. It has no package manager, build step, server-side database, anal"
+  }
+]

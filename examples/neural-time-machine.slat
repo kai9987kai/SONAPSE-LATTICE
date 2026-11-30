@@ -1,0 +1,102 @@
+{
+  "format": "slat/1",
+  "title": "Neural time machine",
+  "tick": 0,
+  "cells": [
+    {
+      "id": "A1",
+      "type": "constant",
+      "label": "Tonic drive",
+      "value": 1.8
+    },
+    {
+      "id": "A2",
+      "type": "constant",
+      "label": "Oscillator rate",
+      "value": 0.18
+    },
+    {
+      "id": "B1",
+      "type": "formula",
+      "label": "Phase",
+      "formula": "=PREVIOUS(B1)+A2"
+    },
+    {
+      "id": "B2",
+      "type": "formula",
+      "label": "Oscillation",
+      "formula": "=SIN(B1)"
+    },
+    {
+      "id": "C1",
+      "type": "lif",
+      "label": "Relay α",
+      "formula": "=A1+B2",
+      "tau": 4,
+      "threshold": 1,
+      "refractoryTicks": 0
+    },
+    {
+      "id": "C2",
+      "type": "lif",
+      "label": "Relay β",
+      "formula": "=A1-B2",
+      "tau": 6,
+      "threshold": 1,
+      "refractoryTicks": 0
+    },
+    {
+      "id": "D1",
+      "type": "neuron",
+      "label": "Readout",
+      "formula": "=B2*0.35",
+      "gain": 1,
+      "bias": 0
+    },
+    {
+      "id": "D2",
+      "type": "formula",
+      "label": "Firing trace",
+      "formula": "=PREVIOUS(D2)*0.92+(C1+C2)*0.08"
+    }
+  ],
+  "edges": [
+    {
+      "from": "C1",
+      "to": "D1",
+      "weight": 0.8,
+      "rate": 0.002
+    },
+    {
+      "from": "C2",
+      "to": "D1",
+      "weight": -0.6,
+      "rate": 0.002
+    },
+    {
+      "from": "D1",
+      "to": "C2",
+      "weight": 0.4,
+      "rate": 0
+    }
+  ],
+  "outputs": {
+    "A1": 1.8,
+    "A2": 0.18,
+    "B1": 0,
+    "B2": 0,
+    "C1": 0,
+    "C2": 0,
+    "D1": 0,
+    "D2": 0
+  },
+  "membrane": {
+    "C1": 0,
+    "C2": 0
+  },
+  "refractory": {
+    "C1": 0,
+    "C2": 0
+  },
+  "events": []
+}

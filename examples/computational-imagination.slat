@@ -1,0 +1,69 @@
+{
+  "format": "slat/1",
+  "title": "Computational imagination",
+  "tick": 0,
+  "cells": [
+    {
+      "id": "A1",
+      "type": "constant",
+      "label": "Goal position",
+      "value": 4
+    },
+    {
+      "id": "B1",
+      "type": "formula",
+      "label": "Observed position",
+      "formula": "=PREVIOUS(B1)+PREVIOUS(D1)"
+    },
+    {
+      "id": "B2",
+      "type": "formula",
+      "label": "Observed displacement",
+      "formula": "=B1-PREVIOUS(B1)"
+    },
+    {
+      "id": "B3",
+      "type": "formula",
+      "label": "Learned step size",
+      "formula": "=IF(GT(PREVIOUS(D1)*PREVIOUS(D1),0),0.5*PREVIOUS(B3)+0.5*B2*PREVIOUS(D1),PREVIOUS(B3))"
+    },
+    {
+      "id": "C1",
+      "type": "formula",
+      "label": "Right candidate",
+      "formula": "=B1+B3"
+    },
+    {
+      "id": "C2",
+      "type": "formula",
+      "label": "Left candidate",
+      "formula": "=B1-B3"
+    },
+    {
+      "id": "D1",
+      "type": "formula",
+      "label": "Selected action",
+      "formula": "=IF(GT((A1-B1)*(A1-B1),0),IF(GT((A1-C1)*(A1-C1),(A1-C2)*(A1-C2)),-1,1),0)"
+    },
+    {
+      "id": "D2",
+      "type": "formula",
+      "label": "Observed reward",
+      "formula": "=-(A1-B1)*(A1-B1)"
+    }
+  ],
+  "edges": [],
+  "outputs": {
+    "A1": 4,
+    "B1": 0,
+    "B2": 0,
+    "B3": 0,
+    "C1": 0,
+    "C2": 0,
+    "D1": 0,
+    "D2": 0
+  },
+  "membrane": {},
+  "refractory": {},
+  "events": []
+}

@@ -1,0 +1,58 @@
+{
+  "format": "slat/1",
+  "title": "Graft laboratory",
+  "tick": 0,
+  "cells": [
+    {
+      "id": "A1",
+      "type": "constant",
+      "label": "Dense input",
+      "value": [
+        0.4,
+        0.9
+      ]
+    },
+    {
+      "id": "B1",
+      "type": "graft",
+      "label": "Linear encoder",
+      "formula": "=A1",
+      "weights": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "C1",
+      "type": "lif",
+      "label": "Spike encoder",
+      "formula": "=B1",
+      "tau": 5,
+      "threshold": 1,
+      "refractoryTicks": 0
+    },
+    {
+      "id": "D1",
+      "type": "formula",
+      "label": "Rate decoder",
+      "formula": "=0.9*PREVIOUS(D1)+0.1*C1"
+    }
+  ],
+  "edges": [],
+  "outputs": {
+    "A1": [
+      0.4,
+      0.9
+    ],
+    "B1": 0,
+    "C1": 0,
+    "D1": 0
+  },
+  "membrane": {
+    "C1": 0
+  },
+  "refractory": {
+    "C1": 0
+  },
+  "events": []
+}

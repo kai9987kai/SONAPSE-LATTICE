@@ -1,0 +1,30 @@
+{
+  "output": "D1",
+  "parameters": [
+    "B1",
+    "C1"
+  ],
+  "samples": [
+    {
+      "inputs": {
+        "A1": -1
+      },
+      "target": -1
+    },
+    {
+      "inputs": {
+        "A1": 0
+      },
+      "target": 1
+    },
+    {
+      "inputs": {
+        "A1": 1
+      },
+      "target": 3
+    }
+  ],
+  "epochs": 300,
+  "optimizer": "adam",
+  "rate": 0.03
+}

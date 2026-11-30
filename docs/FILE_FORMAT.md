@@ -1,0 +1,5 @@
+# slat/1
+
+A UTF-8 JSON document contains format, title, cells, edges, tick, outputs, membrane, refractory and events. Each nested cell embeds a child document with the same format. Minimal documents can omit dynamic fields. A complete runtime snapshot retains all supported simulation state. Scalar values use JavaScript binary64 numbers; vectors and matrices are JSON arrays in row-major order. Invalid formats and graph references fail during construction. Unknown metadata fields are ignored during canonicalization.
+
+Read examples/recursive-cell.slat for a full two-level checkpoint. The CLI's inspect command emits the canonical form. A UI checkpoint stores the simulation; UI undo history, chart history and optimizer jobs have separate lifetimes. SGD for XOR has no persistent optimizer accumulators. Momentum and Adam accumulators are scoped to one fit invocation. Mid-fit continuation is pending. This release reads plain JSON only; a compressed distribution ZIP is unpacked outside the artifact loader.

@@ -1,0 +1,117 @@
+{
+  "format": "slat/1",
+  "title": "Neural XOR",
+  "tick": 0,
+  "cells": [
+    {
+      "id": "A1",
+      "type": "constant",
+      "label": "Input x",
+      "value": 0
+    },
+    {
+      "id": "A2",
+      "type": "constant",
+      "label": "Input y",
+      "value": 1
+    },
+    {
+      "id": "B1",
+      "type": "constant",
+      "label": "Weight",
+      "value": -0.527088949456811
+    },
+    {
+      "id": "C1",
+      "type": "constant",
+      "label": "Weight",
+      "value": -0.2614586525596678
+    },
+    {
+      "id": "D1",
+      "type": "constant",
+      "label": "Bias",
+      "value": 0.008484064601361752
+    },
+    {
+      "id": "E1",
+      "type": "neuron",
+      "label": "Hidden 1",
+      "formula": "=A1*B1+A2*C1+D1",
+      "gain": 1,
+      "bias": 0
+    },
+    {
+      "id": "B2",
+      "type": "constant",
+      "label": "Weight",
+      "value": 0.40976652735844254
+    },
+    {
+      "id": "C2",
+      "type": "constant",
+      "label": "Weight",
+      "value": -0.8989127427339554
+    },
+    {
+      "id": "D2",
+      "type": "constant",
+      "label": "Bias",
+      "value": -0.2609632913954556
+    },
+    {
+      "id": "E2",
+      "type": "neuron",
+      "label": "Hidden 2",
+      "formula": "=A1*B2+A2*C2+D2",
+      "gain": 1,
+      "bias": 0
+    },
+    {
+      "id": "B3",
+      "type": "constant",
+      "label": "Weight",
+      "value": 0.5495259249582887
+    },
+    {
+      "id": "C3",
+      "type": "constant",
+      "label": "Weight",
+      "value": 0.11237714113667607
+    },
+    {
+      "id": "D3",
+      "type": "constant",
+      "label": "Bias",
+      "value": -0.9670135285705328
+    },
+    {
+      "id": "E3",
+      "type": "neuron",
+      "label": "XOR output",
+      "formula": "=E1*B3+E2*C3+D3",
+      "gain": 1,
+      "bias": 0
+    }
+  ],
+  "edges": [],
+  "outputs": {
+    "A1": 0,
+    "A2": 1,
+    "B1": -0.527088949456811,
+    "C1": -0.2614586525596678,
+    "D1": 0.008484064601361752,
+    "E1": 0,
+    "B2": 0.40976652735844254,
+    "C2": -0.8989127427339554,
+    "D2": -0.2609632913954556,
+    "E2": 0,
+    "B3": 0.5495259249582887,
+    "C3": 0.11237714113667607,
+    "D3": -0.9670135285705328,
+    "E3": 0
+  },
+  "membrane": {},
+  "refractory": {},
+  "events": []
+}

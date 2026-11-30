@@ -1,0 +1,29 @@
+{
+  "format": "slat/1",
+  "title": "Affine regression",
+  "cells": [
+    {
+      "id": "A1",
+      "type": "constant",
+      "label": "Input",
+      "value": 0
+    },
+    {
+      "id": "B1",
+      "type": "constant",
+      "label": "Slope",
+      "value": 0
+    },
+    {
+      "id": "C1",
+      "type": "constant",
+      "label": "Intercept",
+      "value": 0
+    },
+    {
+      "id": "D1",
+      "type": "formula",
+      "formula": "=A1*B1+C1"
+    }
+  ]
+}

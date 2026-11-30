@@ -1,0 +1,19 @@
+{
+  "name": "sonapse-lattice",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "lattice": "./cli.js"
+  },
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node scripts/build.js",
+    "test": "node --test tests/runtime.test.js tests/additional.test.js",
+    "test:e2e": "python tests/browser.py",
+    "benchmark:smoke": "node cli.js benchmark experiments/smoke.json"
+  }
+}

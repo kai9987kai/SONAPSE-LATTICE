@@ -1,0 +1,27 @@
+{
+  "format": "slat/1",
+  "title": "Formula discovery",
+  "tick": 0,
+  "cells": [
+    {
+      "id": "A1",
+      "type": "constant",
+      "label": "Input",
+      "value": 0.75
+    },
+    {
+      "id": "B1",
+      "type": "formula",
+      "label": "Candidate",
+      "formula": "=A1"
+    }
+  ],
+  "edges": [],
+  "outputs": {
+    "A1": 0.75,
+    "B1": 0
+  },
+  "membrane": {},
+  "refractory": {},
+  "events": []
+}

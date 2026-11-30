@@ -1,0 +1,56 @@
+{
+  "format": "slat/1",
+  "title": "Recursive cell",
+  "tick": 0,
+  "cells": [
+    {
+      "id": "A1",
+      "type": "constant",
+      "label": "Stimulus",
+      "value": 0.4
+    },
+    {
+      "id": "B1",
+      "type": "nested",
+      "label": "Embedded filter",
+      "formula": "=A1",
+      "input": "A1",
+      "output": "B1",
+      "child": {
+        "format": "slat/1",
+        "title": "Low-pass filter",
+        "tick": 0,
+        "cells": [
+          {
+            "id": "A1",
+            "type": "constant",
+            "label": "Input",
+            "value": 0
+          },
+          {
+            "id": "B1",
+            "type": "formula",
+            "label": "Memory",
+            "formula": "=0.8*PREVIOUS(B1)+0.2*A1"
+          }
+        ],
+        "edges": [],
+        "outputs": {
+          "A1": 0,
+          "B1": 0
+        },
+        "membrane": {},
+        "refractory": {},
+        "events": []
+      }
+    }
+  ],
+  "edges": [],
+  "outputs": {
+    "A1": 0.4,
+    "B1": 0
+  },
+  "membrane": {},
+  "refractory": {},
+  "events": []
+}

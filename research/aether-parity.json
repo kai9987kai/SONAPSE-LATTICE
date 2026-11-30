@@ -1,0 +1,1 @@
+{"schema": "aether.checkpoint.v1", "layer": "output_decoder", "shape": [7, 32], "probes": 8, "max_absolute_error": 1.0864294597290325e-07}
