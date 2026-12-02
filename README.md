@@ -4,6 +4,22 @@ An editable computational spreadsheet for experiments with formulas, spiking neu
 
 ![Measured workbench state](research/workbench.png)
 
+## Start here
+
+- **Try a visible intervention:** follow [First experiment](#first-experiment) to change one drive value and compare the result with the original run at the same tick.
+- **Reproduce a result:** run the CPU smoke benchmark and compare your output with the [per-seed results](docs/SEED_RESULTS.md).
+- **Inspect the engine:** the browser and CLI share a runtime for formulas, delayed synapses, multi-rate updates and recurrent state. A saved `.slat` checkpoint can be replayed or inspected by either interface.
+
+## What v0.1 demonstrates
+
+| Question | Recorded result | Where it stops |
+|---|---|---|
+| Can selected formula mutations beat a random walk? | Selected search reached near-zero held-out error in 5/5 seeds, versus 2/5 for the random walk. | One synthetic polynomial and search grammar. |
+| Do hybrid grafts or learned planners improve these demos? | Direct transmission beat hybrid grafting; reactive control earned higher mean reward than the learned planner. | These particular regression and navigation tasks only. |
+| Can I use arbitrary models and connectomes? | The delivery records a narrow SCX round-trip, validation of NEXUS manifests, and parity for one Aether decoder layer. | General model import, execution of foreign connectomes and shared-bank ingestion are still open. |
+
+See the [delivery report](docs/DELIVERY.md) and [protocols](docs/EXPERIMENTAL_PROTOCOLS.md) for budgets, controls and limitations. To help reproduce the work, report your OS, browser or Node version, example checkpoint, exact steps and expected versus observed behavior. A Firefox or WebKit workflow report would complement the documented Chromium tests.
+
 ## Start on Windows, macOS or Linux
 
 Use Node 20 or newer. The reference run used Node 24.13.1. There are no npm runtime dependencies.
